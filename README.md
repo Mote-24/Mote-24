@@ -22,8 +22,6 @@ update it without code. *Next.js · React · Tailwind CSS*
 **[Smart Compression Sleeve](https://github.com/Mote-24/compression-sleeve)**: wearable for the Conrad Challenge
 that scores muscle-strain risk in real time from EMG, motion and skin temperature. *ESP32 · Arduino · Python*
 
-**[Grow-My-Own](https://github.com/Mote-24/Grow-My-Own)**: the first prototype of Bloom.
-
 ### 🛠️ Tools I use
 
 Python · Java · JavaScript · TypeScript · React · Next.js · Tailwind CSS · PyTorch · Git · Vercel · Supabase
